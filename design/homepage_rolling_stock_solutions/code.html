@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rolling Stock Solutions | Engineering the Kinetic Blueprint</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#091926",
+                    "on-surface": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "tertiary-container": "#1f2e3c",
+                    "on-tertiary-fixed": "#0d1d2a",
+                    "outline": "#75777f",
+                    "tertiary-fixed-dim": "#b8c8da",
+                    "on-secondary-fixed": "#351000",
+                    "inverse-on-surface": "#eff1f4",
+                    "on-tertiary-container": "#8696a6",
+                    "inverse-primary": "#b5c6f1",
+                    "background": "#697989",
+                    "surface-container-highest": "#e0e3e6",
+                    "surface-variant": "#e0e3e6",
+                    "tertiary-fixed": "#d4e4f6",
+                    "on-error-container": "#93000a",
+                    "surface-bright": "#697989",
+                    "secondary-fixed-dim": "#ffb693",
+                    "on-error": "#ffffff",
+                    "surface-dim": "#4a5663",
+                    "surface-container-low": "#5c6a78",
+                    "primary-fixed": "#d8e2ff",
+                    "on-tertiary-fixed-variant": "#394857",
+                    "error-container": "#ffdad6",
+                    "surface": "#697989",
+                    "on-surface-variant": "#e2e8f0",
+                    "on-background": "#ffffff",
+                    "on-primary-fixed": "#061b3c",
+                    "on-primary-fixed-variant": "#35466a",
+                    "primary-container": "#1a2c4e",
+                    "secondary-fixed": "#ffdbcc",
+                    "on-secondary-fixed-variant": "#7a3000",
+                    "on-primary-container": "#cbd5e1",
+                    "outline-variant": "#c5c6cf",
+                    "secondary-container": "#fe6b00",
+                    "primary": "#021738",
+                    "inverse-surface": "#2d3133",
+                    "error": "#ba1a1a",
+                    "primary-fixed-dim": "#b5c6f1",
+                    "surface-container": "#556270",
+                    "on-primary": "#ffffff",
+                    "secondary": "#ff6b00",
+                    "surface-container-lowest": "#3f4954",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-high": "#556270",
+                    "on-secondary-container": "#ffffff",
+                    "surface-tint": "#4d5e83"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glassmorphism {
+            background: rgba(105, 121, 137, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .blueprint-overlay {
+            position: relative;
+            overflow: hidden;
+        }
+        .blueprint-overlay::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(2, 23, 56, 0.3) 0%, rgba(26, 44, 78, 0.3) 100%);
+            pointer-events: none;
+        }
+        .kinetic-line {
+            height: 2px;
+            background: #ff6b00;
+            width: 60%;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-secondary selection:text-white">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 glassmorphism border-b border-white/10">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 py-4">
+<div class="text-2xl font-black text-white tracking-widest font-headline uppercase">
+                Rolling Stock Solutions
+            </div>
+<div class="hidden md:flex items-center space-x-8 font-headline tracking-tighter uppercase font-bold">
+<a class="text-secondary border-b-2 border-secondary pb-1 transition-colors duration-300" href="#">Home</a>
+<a class="text-white opacity-80 hover:text-secondary transition-colors duration-300" href="#">Services</a>
+<a class="text-white opacity-80 hover:text-secondary transition-colors duration-300" href="#">About</a>
+<a class="text-white opacity-80 hover:text-secondary transition-colors duration-300" href="#">Contact</a>
+</div>
+<button class="bg-secondary text-on-secondary px-6 py-2 rounded-md font-headline font-bold uppercase tracking-widest text-sm hover:brightness-110 transition-all active:scale-95 duration-200">
+                Request Consultation
+            </button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative min-height-[921px] pt-32 pb-20 flex items-center overflow-hidden bg-[#021738]">
+<div class="absolute inset-0 opacity-20 pointer-events-none">
+<div class="absolute top-0 right-0 w-1/2 h-full border-l border-outline-variant/10 transform skew-x-12"></div>
+<div class="absolute bottom-0 left-0 w-1/3 h-1/2 border-t border-outline-variant/10"></div>
+</div>
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-12 gap-12 items-center relative z-10">
+<div class="md:col-span-7">
+<span class="inline-block py-1 px-3 bg-secondary/20 border-l-4 border-secondary text-secondary font-headline font-bold text-sm tracking-widest uppercase mb-6">
+                        Technical Leadership
+                    </span>
+<h1 class="text-white font-headline text-5xl md:text-7xl font-bold leading-tight tracking-tighter mb-8">
+                        Engineering Excellence in <span class="text-secondary">Rolling Stock.</span>
+</h1>
+<p class="text-slate-300 text-lg md:text-xl max-w-2xl mb-10 font-light leading-relaxed">
+                        Leveraging over 30 years of elite Defence PSU experience to deliver high-precision technical schematics and kinetic infrastructure for the modern era.
+                    </p>
+<div class="flex flex-wrap gap-6">
+<button class="bg-secondary text-on-secondary px-8 py-4 rounded-md font-headline font-bold uppercase tracking-widest hover:brightness-110 transition-all">
+                            Explore Capabilities
+                        </button>
+<div class="flex items-center gap-4 text-white font-headline font-bold tracking-tighter">
+<span class="text-4xl text-secondary">30+</span>
+<span class="text-xs uppercase leading-tight">Years of PSU<br/>Experience</span>
+</div>
+</div>
+</div>
+<div class="md:col-span-5 relative">
+<div class="blueprint-overlay rounded-xl aspect-[4/5] shadow-2xl border border-white/10">
+<img alt="Technical close-up of high-speed train wheels and suspension system" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIdH5Xv9po-yGplu4-iNJq6bfaHOZch-UI0jh0UvhYUGpPdqk68Zhkqn3Tif9sBAht_d3Jp68w5kpu-OIP8BMzBBf9FWhbVmpFJ95efwqnNu0kXfGyomOlZAIFKHP56QHePJMgZ5xxLsVWBPVWzWRIjgjzNYzkPXFfzpiI1QNZnFp-UCGHj1qPGuTLK-YDK-VuYc2me_v2w8Oy6JGlgR-uSeFi4hJVOYTP65ifZL1vPSLXhioM0pcChG-nR51YfLV_Q5pCC4JSZ_g"/>
+<div class="absolute -top-4 -right-4 w-24 h-24 border-t-2 border-r-2 border-secondary"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience & Legacy (Asymmetric Bento) -->
+<section class="py-24 bg-background">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<div class="md:col-span-4 flex flex-col justify-center">
+<h2 class="font-headline text-4xl font-bold tracking-tighter text-white mb-6">
+                            A Legacy of Precision.
+                        </h2>
+<p class="text-slate-200 font-medium mb-8">
+                            Our foundation is built on the rigorous standards of Defence PSU engineering, where failure is not an option and precision is the primary currency.
+                        </p>
+<div class="kinetic-line mb-2"></div>
+</div>
+<div class="md:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-surface-container-low p-8 rounded-lg border-b-4 border-secondary/20 hover:border-secondary transition-all group">
+<span class="material-symbols-outlined text-4xl text-secondary mb-4 group-hover:scale-110 transition-transform">precision_manufacturing</span>
+<h3 class="font-headline text-xl font-bold mb-4 text-white">Systems Integration</h3>
+<p class="text-sm text-slate-200 leading-relaxed">Sophisticated integration of propulsion, braking, and control systems derived from strategic defense protocols.</p>
+</div>
+<div class="bg-surface-container-low p-8 rounded-lg border-b-4 border-secondary/20 hover:border-secondary transition-all group">
+<span class="material-symbols-outlined text-4xl text-secondary mb-4 group-hover:scale-110 transition-transform">architecture</span>
+<h3 class="font-headline text-xl font-bold mb-4 text-white">Kinetic Infrastructure</h3>
+<p class="text-sm text-slate-200 leading-relaxed">Designing infrastructure that moves. We create the blueprint for heavy-haul and passenger efficiency.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Vision & Mission -->
+<section class="py-24 bg-surface-container relative overflow-hidden">
+<div class="max-w-7xl mx-auto px-8 relative z-10">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
+<div class="space-y-12">
+<div class="relative">
+<h2 class="font-headline text-5xl md:text-6xl font-black text-white/5 absolute -top-8 -left-4 uppercase select-none">Vision</h2>
+<div class="relative">
+<h3 class="font-headline text-3xl font-bold text-white mb-6">Our Vision</h3>
+<p class="text-lg text-slate-100 font-light border-l-4 border-secondary pl-6 py-2">
+                                    To be the global catalyst for the "Kinetic Blueprint," redefining industrial motion through technical superiority and sustainable engineering that stands the test of decades.
+                                </p>
+</div>
+</div>
+<div class="relative pt-12">
+<h2 class="font-headline text-5xl md:text-6xl font-black text-white/5 absolute -top-8 -left-4 uppercase select-none">Mission</h2>
+<div class="relative">
+<h3 class="font-headline text-3xl font-bold text-white mb-6">Our Mission</h3>
+<ul class="space-y-4">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary text-xl mt-1">check_circle</span>
+<span class="text-slate-200">Standardize elite Defence-grade engineering for commercial rolling stock sectors.</span>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary text-xl mt-1">check_circle</span>
+<span class="text-slate-200">Optimize life-cycle management through data-driven predictive maintenance.</span>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary text-xl mt-1">check_circle</span>
+<span class="text-slate-200">Engineer safety into every component, ensuring zero-compromise operations.</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 h-full">
+<div class="space-y-4">
+<div class="blueprint-overlay rounded-lg h-64 border border-white/10">
+<img alt="Interior of a modern high-speed train factory" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOJRDPdJM6_rUlQfAEgMDxhM9v0CHQlrAshtXY7nyQ5k8F-fmKC7NQgLJE1q5xrGD225jdc4u9vCQndAt_yzbeNlhy0CW1bPGudRh7AYg6mBH6PeNd-Id4R3bYqVDIkkc9N3Plmtd8sfuzexIg6k_JY_Ci1hDJWMxxgoDXtfmfyukeF_xyWGsQb91QBAjG5OVm-BY5lD84kQ6eUR8UAYegDvp8q15NRuTxpXlrh0AExN-yrmr91Mxw3HKwYQarMTilr-p_ZmR4aYM"/>
+</div>
+<div class="bg-primary p-6 rounded-lg text-white border border-white/5">
+<span class="font-headline text-3xl font-bold block mb-2">99.8%</span>
+<span class="text-xs uppercase tracking-widest text-slate-400">Engineering Reliability</span>
+</div>
+</div>
+<div class="space-y-4 pt-8">
+<div class="bg-secondary p-6 rounded-lg text-white">
+<span class="font-headline text-3xl font-bold block mb-2">300+</span>
+<span class="text-xs uppercase tracking-widest opacity-80">Strategic Projects</span>
+</div>
+<div class="blueprint-overlay rounded-lg h-64 border border-white/10">
+<img alt="Abstract aerial view of railway tracks" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIMGVtwwr5BuI0Dex_5aOx1e-iXYYPxeG6ecAx3_wNm3lqLu4pQWe2xygDVUB-InKAY4PQ1dK5kSc_8X-J5wrccQQeF7A_M_K4Ocs5Ag2aXIeEeKfQcmukPmmvEOd9QD_9XdxXsKPzqQqgWnrrEqklSU6rc8-0Jd5cCo-g9enulPiy0Ec_qNlujBD1ydZ6oTEFte_bGVjDeF5vmpF_mh0Yy7Jvxq9Hz2Db8cI7sdcttiLxQPib5K-2NOeOTbyxeFSKnMcBXEcxiqM"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Strategic Expertise Strip -->
+<section class="py-12 bg-primary">
+<div class="max-w-7xl mx-auto px-8 flex flex-wrap justify-between items-center gap-8">
+<span class="text-white/40 font-headline font-bold uppercase tracking-widest text-sm">Strategic Partners</span>
+<div class="flex flex-wrap gap-12 items-center grayscale opacity-80">
+<div class="text-white font-headline font-black text-xl italic tracking-tighter">METRO-CORP</div>
+<div class="text-white font-headline font-black text-xl italic tracking-tighter">DEF-SYSTEMS</div>
+<div class="text-white font-headline font-black text-xl italic tracking-tighter">RAIL-INTEL</div>
+<div class="text-white font-headline font-black text-xl italic tracking-tighter">KINETIC-IND</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 bg-[#021738]">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 max-w-7xl mx-auto px-8">
+<div class="col-span-1 md:col-span-1">
+<div class="text-xl font-bold text-white tracking-tight font-headline uppercase mb-6">Rolling Stock Solutions</div>
+<p class="text-slate-400 text-sm leading-relaxed mb-6 font-body">
+                    Engineering the Kinetic Blueprint for global infrastructure and strategic industrial defense.
+                </p>
+</div>
+<div>
+<h4 class="text-secondary font-headline font-bold uppercase tracking-widest text-xs mb-6">Expertise</h4>
+<ul class="space-y-3 font-manrope text-sm">
+<li><a class="text-slate-400 hover:text-white hover:translate-x-1 transition-all inline-block" href="#">Manufacturing</a></li>
+<li><a class="text-slate-400 hover:text-white hover:translate-x-1 transition-all inline-block" href="#">Systems</a></li>
+<li><a class="text-slate-400 hover:text-white hover:translate-x-1 transition-all inline-block" href="#">Infrastructure</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-secondary font-headline font-bold uppercase tracking-widest text-xs mb-6">Company</h4>
+<ul class="space-y-3 font-manrope text-sm">
+<li><a class="text-slate-400 hover:text-white hover:translate-x-1 transition-all inline-block" href="#">Life Cycle Management</a></li>
+<li><a class="text-slate-400 hover:text-white hover:translate-x-1 transition-all inline-block" href="#">Privacy Policy</a></li>
+<li><a class="text-slate-400 hover:text-white hover:translate-x-1 transition-all inline-block" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-secondary font-headline font-bold uppercase tracking-widest text-xs mb-6">Headquarters</h4>
+<p class="text-slate-400 text-sm font-manrope">
+                    Industrial Zone IV, Suite 800<br/>
+                    Strategic Engineering District<br/>
+                    contact@rollingstock.solutions
+                </p>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-12 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-white/40 text-xs font-manrope">
+                © 2024 Rolling Stock Solutions. Engineering the Kinetic Blueprint.
+            </p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-white/40 hover:text-secondary cursor-pointer transition-colors">hub</span>
+<span class="material-symbols-outlined text-white/40 hover:text-secondary cursor-pointer transition-colors">memory</span>
+<span class="material-symbols-outlined text-white/40 hover:text-secondary cursor-pointer transition-colors">precision_manufacturing</span>
+</div>
+</div>
+</footer>
+</body></html>

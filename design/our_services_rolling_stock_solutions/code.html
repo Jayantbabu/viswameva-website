@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&amp;family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#091926",
+                    "on-surface": "#191c1e",
+                    "on-secondary": "#ffffff",
+                    "tertiary-container": "#1f2e3c",
+                    "on-tertiary-fixed": "#0d1d2a",
+                    "outline": "#75777f",
+                    "tertiary-fixed-dim": "#b8c8da",
+                    "on-secondary-fixed": "#351000",
+                    "inverse-on-surface": "#eff1f4",
+                    "on-tertiary-container": "#8696a6",
+                    "inverse-primary": "#b5c6f1",
+                    "background": "#697989",
+                    "surface-container-highest": "#e0e3e6",
+                    "surface-variant": "#e0e3e6",
+                    "tertiary-fixed": "#d4e4f6",
+                    "on-error-container": "#93000a",
+                    "surface-bright": "#f7f9fc",
+                    "secondary-fixed-dim": "#ffb693",
+                    "on-error": "#ffffff",
+                    "surface-dim": "#d8dadd",
+                    "surface-container-low": "#f2f4f7",
+                    "primary-fixed": "#d8e2ff",
+                    "on-tertiary-fixed-variant": "#394857",
+                    "error-container": "#ffdad6",
+                    "surface": "#697989",
+                    "on-surface-variant": "#44474e",
+                    "on-background": "#ffffff",
+                    "on-primary-fixed": "#061b3c",
+                    "on-primary-fixed-variant": "#35466a",
+                    "primary-container": "#1a2c4e",
+                    "secondary-fixed": "#ffdbcc",
+                    "on-secondary-fixed-variant": "#7a3000",
+                    "on-primary-container": "#8394bc",
+                    "outline-variant": "#c5c6cf",
+                    "secondary-container": "#fe6b00",
+                    "primary": "#021738",
+                    "inverse-surface": "#2d3133",
+                    "error": "#ba1a1a",
+                    "primary-fixed-dim": "#b5c6f1",
+                    "surface-container": "#eceef1",
+                    "on-primary": "#ffffff",
+                    "secondary": "#ffa500",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-high": "#e6e8eb",
+                    "on-secondary-container": "#572000",
+                    "surface-tint": "#4d5e83"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glassmorphism {
+            background: rgba(105, 121, 137, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .blueprint-overlay {
+            position: relative;
+        }
+        .blueprint-overlay::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: #021738;
+            opacity: 0.2;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-white font-body selection:bg-secondary selection:text-white">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md shadow-lg glassmorphism">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 py-4">
+<span class="text-2xl font-black text-white tracking-widest font-headline">Rolling Stock Solutions</span>
+<!-- Desktop Navigation -->
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-headline tracking-tighter uppercase font-bold text-white opacity-80 hover:text-secondary transition-colors duration-300" href="#">Home</a>
+<a class="font-headline tracking-tighter uppercase font-bold text-secondary border-b-2 border-secondary pb-1 transition-colors duration-300" href="#">Services</a>
+<a class="font-headline tracking-tighter uppercase font-bold text-white opacity-80 hover:text-secondary transition-colors duration-300" href="#">About</a>
+<a class="font-headline tracking-tighter uppercase font-bold text-white opacity-80 hover:text-secondary transition-colors duration-300" href="#">Contact</a>
+</div>
+<button class="bg-secondary text-on-secondary px-6 py-2 font-headline tracking-tighter uppercase font-bold rounded-DEFAULT scale-95 duration-200 ease-in-out hover:bg-secondary-container">
+                Request Consultation
+            </button>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section: Kinetic Blueprint -->
+<section class="relative min-h-[614px] flex items-center overflow-hidden bg-primary">
+<div class="absolute inset-0 opacity-30">
+<img alt="Technical blueprint of a locomotive" class="w-full h-full object-cover grayscale" data-alt="Monochrome technical blueprint background of a high-speed train engine with detailed engineering line art and measurements" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyO1ACRhaUQnE4ilMYZOWGxHoaWFCPBo1bEMrsOyiNw94afnGDKQB0sy-pOmmujSfMs8Xfkr0EqojkglYOAr2FN3wL8pbZDcv96sZA4E3BqnlSXt9lsEDg8XBlXIa0SCsPJ5Iwg9FN5y80n6qElUwPa2qrzkG67o0euTMLrIslAfXQ9vvvPYOLd6yGGhthqPifjFeaqMYIzUF7rq2VpDlyQSKeoNpSrgHIWL1cJWkLHOqo_u64-aeUdx9NpSC0Uiw9tNP13hUvS80"/>
+<div class="absolute inset-0 bg-gradient-to-br from-primary via-primary-container to-transparent"></div>
+</div>
+<div class="relative max-w-7xl mx-auto px-8 w-full">
+<div class="max-w-3xl">
+<span class="text-secondary font-headline font-bold tracking-[0.2em] uppercase text-sm mb-4 block">Our Expertise</span>
+<h1 class="text-display-lg text-white font-headline font-black leading-none tracking-tight text-6xl md:text-8xl mb-8">
+                        The Kinetic <br/><span class="text-secondary">Blueprint.</span>
+</h1>
+<p class="text-on-primary-container text-xl md:text-2xl font-light leading-relaxed">
+                        We don't just build rail systems; we engineer the fluid motion of modern infrastructure through precision consultancy and high-performance manufacturing.
+                    </p>
+</div>
+</div>
+<!-- Technical Decorative Element -->
+<div class="absolute right-0 bottom-0 w-1/3 h-1/2 border-t border-l border-secondary/20 hidden lg:block">
+<div class="absolute top-0 left-0 w-4 h-4 bg-secondary"></div>
+<div class="p-8 text-on-primary-container/40 font-headline text-xs tracking-widest uppercase">
+                    [System.Spec_RSS_V4]
+                </div>
+</div>
+</section>
+<!-- Services Bento Grid -->
+<section class="py-24 max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- 01. Rolling Stock Manufacturing -->
+<div class="md:col-span-8 bg-surface-container-low/95 p-12 relative overflow-hidden group">
+<div class="relative z-10 flex flex-col h-full">
+<div class="flex items-center gap-4 mb-12">
+<span class="text-secondary font-headline font-black text-4xl">01</span>
+<div class="h-px flex-grow bg-outline-variant/30"></div>
+<span class="material-symbols-outlined text-secondary scale-150" data-icon="precision_manufacturing">precision_manufacturing</span>
+</div>
+<h2 class="text-4xl font-headline font-extrabold text-primary mb-6 tracking-tight">Rolling Stock <br/>Manufacturing</h2>
+<p class="text-on-surface-variant max-w-md mb-8 leading-relaxed">
+                            Custom fabrication of locomotives, passenger coaches, and freight wagons. Our facility utilizes advanced robotics and metallurgical precision to deliver stock that exceeds international safety standards.
+                        </p>
+<ul class="space-y-3 mb-12 font-label text-sm text-on-surface">
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-secondary"></span> High-Speed Intercity Platforms</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-secondary"></span> Heavy-Haul Freight Solutions</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-secondary"></span> Light Rail Transit (LRT) Modules</li>
+</ul>
+<div class="mt-auto">
+<a class="inline-flex items-center text-primary font-bold gap-2 group-hover:gap-4 transition-all" href="#">
+                                VIEW SPECIFICATIONS <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Image Bleed -->
+<div class="absolute top-0 right-0 w-1/3 h-full opacity-10 group-hover:opacity-20 transition-opacity">
+<img alt="Train manufacturing detail" class="h-full object-cover" data-alt="Detailed close-up of heavy industrial train wheel manufacturing with sparks and metallic textures in a factory setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhjPlrQqkvAY6uYBIoK5MburagZaFGyWMiw-g77-eZ9vyiEZ8oBi3pEsbxHa9KvP1685l4_YRruTC4Qk6VVRo97HWX0OO5myc3orZeZnVtvI6kb0D8Ei_ilb2zjAM0g0T_y0WCzKYB0qoZWpfzYOSuckqEfOZNPAzNA-rutVlHfg-OCxsLcZtdaQ6Gg6T8rrOAnUHFnhvjjqBmkq6kfz81EO4pw0SMGp9yIa8L1w_lN6bjvEsHky5OwLelGKzjQDijfIhBy0PhMXk"/>
+</div>
+</div>
+<!-- 02. Systems Integration -->
+<div class="md:col-span-4 bg-primary p-12 text-white relative flex flex-col">
+<div class="flex items-center gap-4 mb-12">
+<span class="text-secondary font-headline font-black text-4xl">02</span>
+<span class="material-symbols-outlined text-secondary" data-icon="settings_input_component">settings_input_component</span>
+</div>
+<h2 class="text-3xl font-headline font-extrabold mb-6 tracking-tight">Systems <br/>Intelligence</h2>
+<p class="text-on-primary-container text-sm leading-relaxed mb-8">
+                        The digital nervous system of the railway. We integrate real-time signaling, automated braking, and passenger information systems into a unified technical architecture.
+                    </p>
+<div class="mt-auto space-y-4">
+<div class="p-4 bg-primary-container border-l-2 border-secondary">
+<span class="text-xs text-secondary font-bold uppercase tracking-widest block mb-1">Active Tech</span>
+<span class="text-sm">ETCS Level 2 Integration</span>
+</div>
+<div class="p-4 bg-primary-container border-l-2 border-secondary/40">
+<span class="text-xs text-on-primary-container font-bold uppercase tracking-widest block mb-1">Network</span>
+<span class="text-sm">5G Rail-to-Cloud Link</span>
+</div>
+</div>
+</div>
+<!-- 03. Infrastructure Establishment -->
+<div class="md:col-span-4 bg-surface-container-high/95 p-12 relative flex flex-col group">
+<div class="absolute -top-4 -right-4 w-24 h-24 border-r-2 border-t-2 border-secondary/20 transition-all group-hover:top-0 group-hover:right-0"></div>
+<div class="flex items-center gap-4 mb-12">
+<span class="text-secondary font-headline font-black text-4xl">03</span>
+<span class="material-symbols-outlined text-primary" data-icon="foundation">foundation</span>
+</div>
+<h2 class="text-3xl font-headline font-extrabold text-primary mb-6 tracking-tight">Infrastructure Establishment</h2>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                        From ballastless track foundations to electrified overhead lines. We establish the physical corridors that define regional connectivity and urban growth.
+                    </p>
+<div class="mt-8 flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container-highest text-[10px] font-bold uppercase tracking-tighter">BIM Modeling</span>
+<span class="px-3 py-1 bg-surface-container-highest text-[10px] font-bold uppercase tracking-tighter">Seismic Reinforcement</span>
+</div>
+</div>
+<!-- 04. Life Cycle Management -->
+<div class="md:col-span-8 bg-white/95 p-12 relative overflow-hidden shadow-sm">
+<div class="grid md:grid-cols-2 gap-12">
+<div>
+<div class="flex items-center gap-4 mb-12">
+<span class="text-secondary font-headline font-black text-4xl">04</span>
+<span class="material-symbols-outlined text-secondary" data-icon="update">update</span>
+</div>
+<h2 class="text-4xl font-headline font-extrabold text-primary mb-6 tracking-tight">Life Cycle <br/>Management</h2>
+<p class="text-on-surface-variant mb-6">
+                                Predictive maintenance and sustainable decommissioning. We ensure your assets maintain peak efficiency for 30+ years through data-driven oversight.
+                            </p>
+<button class="bg-primary text-white px-8 py-3 font-headline tracking-tighter uppercase font-bold text-sm hover:bg-tertiary transition-colors">
+                                EXPLORE LIFE CYCLE MODEL
+                            </button>
+</div>
+<div class="relative bg-surface-container-low p-8">
+<div class="space-y-6">
+<div class="flex justify-between items-end border-b border-outline-variant/20 pb-2">
+<span class="text-xs font-bold text-on-surface-variant">OPERATIONAL UPTIME</span>
+<span class="text-2xl font-headline font-black text-secondary">99.8%</span>
+</div>
+<div class="flex justify-between items-end border-b border-outline-variant/20 pb-2">
+<span class="text-xs font-bold text-on-surface-variant">MAINTENANCE CYCLE</span>
+<span class="text-2xl font-headline font-black text-secondary">PREDICTIVE</span>
+</div>
+<div class="flex justify-between items-end border-b border-outline-variant/20 pb-2">
+<span class="text-xs font-bold text-on-surface-variant">ASSET LONGEVITY</span>
+<span class="text-2xl font-headline font-black text-secondary">+15YRS</span>
+</div>
+</div>
+<!-- Small Technical Line -->
+<div class="absolute bottom-0 right-0 w-full h-1 bg-gradient-to-r from-transparent via-secondary to-transparent"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Technical Process Section -->
+<section class="py-24 bg-background">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-xl">
+<h2 class="text-5xl font-headline font-black text-white leading-tight tracking-tighter">THE RSS <span class="text-secondary">FRAMEWORK.</span></h2>
+<p class="text-white/80 mt-4">A systematic approach to railway engineering that balances speed, safety, and scalability.</p>
+</div>
+<div class="hidden md:block text-right">
+<span class="text-xs font-headline font-bold text-secondary uppercase tracking-[0.4em]">Proprietary Methodology</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-16">
+<div class="space-y-6">
+<div class="w-12 h-12 flex items-center justify-center bg-white text-primary font-headline font-black">A</div>
+<h3 class="text-xl font-headline font-bold text-white">Discovery &amp; Schematic</h3>
+<p class="text-sm text-white/70 leading-relaxed">Deep analysis of topographical and logistical constraints. We define the blueprint before a single bolt is turned.</p>
+</div>
+<div class="space-y-6">
+<div class="w-12 h-12 flex items-center justify-center bg-white text-primary font-headline font-black">B</div>
+<h3 class="text-xl font-headline font-bold text-white">Kinetic Execution</h3>
+<p class="text-sm text-white/70 leading-relaxed">Parallel manufacturing and site establishment. High-precision coordination across multiple workstreams.</p>
+</div>
+<div class="space-y-6">
+<div class="w-12 h-12 flex items-center justify-center bg-white text-primary font-headline font-black">C</div>
+<h3 class="text-xl font-headline font-bold text-white">Systemic Optimization</h3>
+<p class="text-sm text-white/70 leading-relaxed">Testing, commissioning, and digital handoff. We ensure the infrastructure lives and breathes at maximum efficiency.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-32 bg-primary overflow-hidden relative">
+<div class="absolute left-0 bottom-0 opacity-10">
+<span class="text-[20rem] font-headline font-black text-white leading-none tracking-tighter select-none">ENGINEERED</span>
+</div>
+<div class="relative max-w-7xl mx-auto px-8 text-center">
+<h2 class="text-4xl md:text-6xl font-headline font-black text-white mb-12 tracking-tight">Ready to build the <br/><span class="text-secondary">next generation</span> of rail?</h2>
+<div class="flex flex-col md:flex-row justify-center gap-6">
+<button class="bg-secondary text-on-secondary px-12 py-4 font-headline tracking-tighter uppercase font-black rounded-DEFAULT hover:bg-secondary-container transition-all">
+                        Consult Our Engineers
+                    </button>
+<button class="border-2 border-white text-white px-12 py-4 font-headline tracking-tighter uppercase font-black rounded-DEFAULT hover:bg-white hover:text-primary transition-all">
+                        Download Capabilities
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 bg-primary dark:bg-primary-container text-white dark:text-secondary">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 max-w-7xl mx-auto px-8">
+<div class="space-y-4">
+<span class="text-xl font-bold text-white tracking-tight font-headline">Rolling Stock Solutions</span>
+<p class="font-manrope text-sm text-on-primary/60 max-w-xs">Engineering the Kinetic Blueprint for global transit networks.</p>
+</div>
+<div class="flex flex-col gap-3">
+<span class="text-xs font-bold text-secondary uppercase tracking-widest mb-2">Core Sectors</span>
+<a class="font-manrope text-sm text-on-primary/60 hover:text-white hover:translate-x-1 transition-transform duration-200" href="#">Manufacturing</a>
+<a class="font-manrope text-sm text-on-primary/60 hover:text-white hover:translate-x-1 transition-transform duration-200" href="#">Systems</a>
+<a class="font-manrope text-sm text-on-primary/60 hover:text-white hover:translate-x-1 transition-transform duration-200" href="#">Infrastructure</a>
+</div>
+<div class="flex flex-col gap-3">
+<span class="text-xs font-bold text-secondary uppercase tracking-widest mb-2">Resources</span>
+<a class="font-manrope text-sm text-on-primary/60 hover:text-white hover:translate-x-1 transition-transform duration-200" href="#">Life Cycle Management</a>
+<a class="font-manrope text-sm text-on-primary/60 hover:text-white hover:translate-x-1 transition-transform duration-200" href="#">Privacy Policy</a>
+<a class="font-manrope text-sm text-on-primary/60 hover:text-white hover:translate-x-1 transition-transform duration-200" href="#">Terms of Service</a>
+</div>
+<div class="space-y-4">
+<span class="text-xs font-bold text-secondary uppercase tracking-widest block mb-2">HQ</span>
+<p class="font-manrope text-sm text-on-primary/60">Industrial Park West, <br/>Engineering Quarter, <br/>London, UK</p>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 pt-12 mt-12 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-manrope text-sm text-on-primary/40">© 2024 Rolling Stock Solutions. Engineering the Kinetic Blueprint.</p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-on-primary/40 hover:text-secondary cursor-pointer" data-icon="language">language</span>
+<span class="material-symbols-outlined text-on-primary/40 hover:text-secondary cursor-pointer" data-icon="share">share</span>
+</div>
+</div>
+</footer>
+</body></html>

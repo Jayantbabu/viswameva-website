@@ -1,26 +1,164 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  --navy: #021738;
+  --navy-soft: #1a2c4e;
+  --steel: #697989;
+  --copy: #ffffff;
+  --accent: #26c289;
+  --accent-soft: rgba(38, 194, 137, 0.24);
+  --background: #697989;
+  --foreground: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top right, rgba(255, 255, 255, 0.08), transparent 28%),
+    linear-gradient(135deg, var(--navy) 0%, var(--navy-soft) 28%, var(--steel) 100%);
+  color: var(--copy);
+  font-family: var(--font-body), sans-serif;
+}
+
+a,
+button,
+input,
+textarea,
+select {
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease,
+    transform 180ms ease;
+}
+
+.font-display {
+  font-family: var(--font-display), sans-serif;
+}
+
+.page-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.page-section::before {
+  position: absolute;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px) 0 0 / 96px 96px,
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px) 0 0 / 96px 96px;
+  opacity: 0.12;
+}
+
+.glass-panel {
+  background: rgba(105, 121, 137, 0.48);
+  backdrop-filter: blur(18px);
+}
+
+.technical-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.technical-card::after {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 4rem;
+  height: 4rem;
+  border-top: 2px solid rgba(38, 194, 137, 0.45);
+  border-right: 2px solid rgba(38, 194, 137, 0.45);
+  content: "";
+}
+
+.placeholder-panel {
+  position: relative;
+  min-height: 20rem;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background:
+    linear-gradient(135deg, rgba(2, 23, 56, 0.96), rgba(26, 44, 78, 0.82)),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0));
+}
+
+.placeholder-grid {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px) 0 0 / 44px 44px,
+    linear-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px) 0 0 / 44px 44px;
+  opacity: 0.22;
+}
+
+.placeholder-wash {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at top right, rgba(38, 194, 137, 0.32), transparent 26%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.02), rgba(38, 194, 137, 0.08));
+}
+
+.placeholder-chip {
+  position: absolute;
+  left: 1.25rem;
+  bottom: 1.25rem;
+  display: inline-flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  border-left: 3px solid currentColor;
+  padding: 0.75rem 0.85rem;
+  font-family: var(--font-display), sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+}
+
+.placeholder-chip small {
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  opacity: 0.78;
+}
+
+.placeholder-bracket {
+  position: absolute;
+  right: 1.1rem;
+  top: 1.1rem;
+  width: 5rem;
+  height: 5rem;
+  border-right: 2px solid rgba(255, 255, 255, 0.34);
+  border-top: 2px solid rgba(255, 255, 255, 0.34);
+}
+
+.cta-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  font-family: var(--font-display), sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.cta-link::before {
+  width: 2.5rem;
+  height: 2px;
+  content: "";
+  background: var(--accent);
 }
