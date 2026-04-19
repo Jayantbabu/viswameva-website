@@ -1,5 +1,6 @@
 import Link from "next/link";
 
+import { MobileNav } from "@/app/_components/mobile-nav";
 import { company } from "@/app/_data/company";
 
 const navItems = [
@@ -17,7 +18,7 @@ type SiteShellProps = {
 export function SiteShell({ activePath, children }: SiteShellProps) {
   return (
     <>
-      <header className="sticky top-0 z-50 border-b border-white/10 bg-[color:rgba(2,23,56,0.82)] backdrop-blur-xl">
+      <header className="sticky top-0 z-50 border-b border-white/10 bg-[color:rgba(2,23,56,0.82)] backdrop-blur-xl md:overflow-visible">
         <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-6 px-5 py-4 md:px-8">
           <Link
             href="/"
@@ -50,6 +51,7 @@ export function SiteShell({ activePath, children }: SiteShellProps) {
           >
             Request Consultation
           </Link>
+          <MobileNav activePath={activePath} items={navItems} />
         </div>
       </header>
       <main className="flex-1">{children}</main>

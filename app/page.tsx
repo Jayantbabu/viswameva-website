@@ -50,7 +50,7 @@ export default function HomePage() {
                 />
                 <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(12,36,70,0.18),rgba(12,36,70,0.5))]" />
               </div>
-              <div className="absolute right-0 top-8 h-60 w-60 overflow-hidden rounded-2xl border border-white/20 shadow-xl">
+              <div className="absolute right-0 top-8 h-40 w-48 overflow-hidden rounded-2xl border border-white/20 shadow-xl">
                 <Image
                   src="/images/train9.jpg"
                   alt="Train detail"
@@ -60,7 +60,7 @@ export default function HomePage() {
                 />
                 <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(111,212,57,0.06),rgba(12,36,70,0.38))]" />
               </div>
-              <div className="absolute bottom-6 right-6 h-50 w-50 overflow-hidden rounded-2xl border border-white/20 shadow-xl">
+              <div className="absolute bottom-6 right-6 h-40 w-48 overflow-hidden rounded-2xl border border-white/20 shadow-xl">
                 <Image
                   src="/images/train7.jpg"
                   alt="Passenger train in motion"
