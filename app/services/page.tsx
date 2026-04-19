@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 import { SiteShell } from "@/app/_components/site-shell";
@@ -7,7 +8,18 @@ export default function ServicesPage() {
   return (
     <SiteShell activePath="/services">
       <section className="page-section border-b border-white/10 bg-[var(--navy)] px-5 pb-20 pt-16 md:px-8 md:pb-24 md:pt-20">
-        <div className="mx-auto max-w-7xl">
+        <div className="absolute inset-0">
+          <Image
+            src="/images/TechBlueprintTrain.png"
+            alt="Technical blueprint of a train"
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover opacity-24"
+          />
+          <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(2,23,56,0.96),rgba(2,23,56,0.86),rgba(191,215,253,0.34))]" />
+        </div>
+        <div className="relative z-10 mx-auto max-w-7xl">
           <span className="mb-4 block font-display text-sm font-bold uppercase tracking-[0.26em] text-[var(--accent)]">
             Our Expertise
           </span>
@@ -24,8 +36,9 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section className="page-section border-b border-white/10 px-5 py-20 md:px-8 md:py-24">
-        <div className="mx-auto grid max-w-7xl gap-8 md:grid-cols-12">
+      <div className="light-gradient-section">
+        <section className="page-section border-b border-white/10 px-5 py-20 md:px-8 md:py-24">
+          <div className="mx-auto grid max-w-7xl gap-8 md:grid-cols-12">
           <article className="relative overflow-hidden bg-white/92 p-10 text-[var(--navy)] md:col-span-8">
             <div className="relative z-10 flex h-full flex-col">
               <div className="mb-10 flex items-center gap-4">
@@ -52,7 +65,16 @@ export default function ServicesPage() {
                 View specifications
               </Link>
             </div>
-            <div className="absolute right-0 top-0 h-full w-1/3 bg-[linear-gradient(180deg,rgba(2,23,56,0.08),rgba(38,194,137,0.12))]" />
+            <div className="absolute right-0 top-0 h-full w-[38%] overflow-hidden">
+              <Image
+                src="/images/manufacture1.png"
+                alt="Manufacturing line for rolling stock"
+                fill
+                sizes="(min-width: 768px) 24vw, 100vw"
+                className="object-cover"
+              />
+              <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(2,23,56,0.08),rgba(111,212,57,0.14))]" />
+            </div>
           </article>
 
           <article className="flex flex-col bg-[var(--navy)] p-10 md:col-span-4">
@@ -74,35 +96,35 @@ export default function ServicesPage() {
                   className={`border-l-2 p-4 ${
                     index === 0
                       ? "border-[var(--accent)] bg-[var(--navy-soft)]"
-                      : "border-[color:rgba(38,194,137,0.4)] bg-[var(--navy-soft)]"
+                      : "border-[color:rgba(111,212,57,0.4)] bg-[var(--navy-soft)]"
                   }`}
                 >
                   <span className="block font-display text-xs font-bold uppercase tracking-[0.22em] text-[var(--accent)]">
                     Active Focus
                   </span>
-                  <span className="mt-2 block text-sm text-white">{item}</span>
+                  <span className="mt-2 block text-sm text-[var(--navy)]">{item}</span>
                 </div>
               ))}
             </div>
           </article>
 
-          <article className="technical-card p-10 md:col-span-4">
+          <article className="technical-card p-10 text-[var(--navy)] md:col-span-4">
             <div className="mb-10 flex items-center gap-4">
               <span className="font-display text-4xl font-black text-[var(--accent)]">
                 {company.expertise[2].number}
               </span>
             </div>
-            <h2 className="font-display text-3xl font-extrabold tracking-[-0.04em] text-white">
+            <h2 className="font-display text-3xl font-extrabold tracking-[-0.04em] text-[var(--navy)]">
               {company.expertise[2].title}
             </h2>
-            <p className="mt-6 text-sm leading-7 text-white/74">
+            <p className="mt-6 text-sm leading-7 text-[color:rgba(2,23,56,0.74)]">
               {company.expertise[2].body}
             </p>
             <div className="mt-8 flex flex-wrap gap-2">
               {company.expertise[2].bullets.map((item) => (
                 <span
                   key={item}
-                  className="bg-white/12 px-3 py-2 font-display text-[0.62rem] font-bold uppercase tracking-[0.16em] text-white/84"
+                  className="bg-[color:rgba(2,23,56,0.08)] px-3 py-2 font-display text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[color:rgba(2,23,56,0.82)]"
                 >
                   {item}
                 </span>
@@ -150,17 +172,17 @@ export default function ServicesPage() {
               </div>
             </div>
           </article>
-        </div>
-      </section>
+          </div>
+        </section>
 
-      <section className="border-b border-white/10 bg-[color:rgba(2,23,56,0.55)] px-5 py-20 md:px-8 md:py-24">
-        <div className="mx-auto max-w-7xl">
+        <section className="border-b border-white/10 px-5 py-20 md:px-8 md:py-24">
+          <div className="mx-auto max-w-7xl">
           <div className="mb-16 flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
             <div className="max-w-2xl">
-              <h2 className="font-display text-5xl font-black leading-tight tracking-[-0.05em] text-white">
+              <h2 className="font-display text-5xl font-black leading-tight tracking-[-0.05em] text-[var(--navy)]">
                 The RSS framework.
               </h2>
-              <p className="mt-4 text-base leading-8 text-white/74">
+              <p className="mt-4 text-base leading-8 text-[color:rgba(2,23,56,0.74)]">
                 A methodical approach that combines discovery, production
                 establishment, and optimized execution across each program phase.
               </p>
@@ -192,15 +214,16 @@ export default function ServicesPage() {
                 <div className="flex h-12 w-12 items-center justify-center bg-white font-display text-xl font-black text-[var(--navy)]">
                   {item.step}
                 </div>
-                <h3 className="font-display text-xl font-bold text-white">
+                <h3 className="font-display text-xl font-bold text-[var(--navy)]">
                   {item.title}
                 </h3>
-                <p className="text-sm leading-7 text-white/72">{item.body}</p>
+                <p className="text-sm leading-7 text-[color:rgba(2,23,56,0.72)]">{item.body}</p>
               </article>
             ))}
           </div>
-        </div>
-      </section>
+          </div>
+        </section>
+      </div>
 
       <section className="relative overflow-hidden bg-[var(--navy)] px-5 py-24 md:px-8 md:py-32">
         <div className="absolute bottom-0 left-0 opacity-10">
@@ -217,7 +240,7 @@ export default function ServicesPage() {
           <div className="mt-10 flex flex-col justify-center gap-6 md:flex-row">
             <Link
               href="/contact"
-              className="rounded-sm bg-[var(--accent)] px-12 py-4 font-display text-sm font-black uppercase tracking-[0.24em] text-white hover:brightness-110"
+              className="rounded-sm bg-[var(--accent)] px-12 py-4 font-display text-sm font-black uppercase tracking-[0.24em] text-[var(--navy)] hover:brightness-110"
             >
               Consult Our Engineers
             </Link>

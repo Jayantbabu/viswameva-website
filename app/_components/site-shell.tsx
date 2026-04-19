@@ -17,7 +17,7 @@ type SiteShellProps = {
 export function SiteShell({ activePath, children }: SiteShellProps) {
   return (
     <>
-      <header className="sticky top-0 z-50 border-b border-white/10 bg-[color:rgba(2,23,56,0.8)] backdrop-blur-xl">
+      <header className="sticky top-0 z-50 border-b border-white/10 bg-[color:rgba(2,23,56,0.82)] backdrop-blur-xl">
         <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-6 px-5 py-4 md:px-8">
           <Link
             href="/"
@@ -46,7 +46,7 @@ export function SiteShell({ activePath, children }: SiteShellProps) {
           </nav>
           <Link
             href="/contact"
-            className="hidden rounded-sm bg-[var(--accent)] px-5 py-3 font-display text-xs font-bold uppercase tracking-[0.25em] text-white transition hover:brightness-110 md:inline-flex"
+            className="hidden rounded-sm bg-[var(--accent)] px-5 py-3 font-display text-xs font-bold uppercase tracking-[0.25em] text-[var(--navy)] transition hover:brightness-110 md:inline-flex"
           >
             Request Consultation
           </Link>

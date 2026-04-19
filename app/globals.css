@@ -9,13 +9,13 @@
 
 :root {
   --navy: #021738;
-  --navy-soft: #1a2c4e;
-  --steel: #697989;
-  --copy: #ffffff;
-  --accent: #26c289;
-  --accent-soft: rgba(38, 194, 137, 0.24);
-  --background: #697989;
-  --foreground: #ffffff;
+  --navy-soft: #e8efff;
+  --steel: #bfd7fd;
+  --copy: #f7fbff;
+  --accent: #6fd439;
+  --accent-soft: rgba(111, 212, 57, 0.24);
+  --background: #bfd7fd;
+  --foreground: #f7fbff;
 }
 
 * {
@@ -29,8 +29,8 @@ html {
 body {
   min-height: 100vh;
   background:
-    radial-gradient(circle at top right, rgba(255, 255, 255, 0.08), transparent 28%),
-    linear-gradient(135deg, var(--navy) 0%, var(--navy-soft) 28%, var(--steel) 100%);
+    radial-gradient(circle at top right, rgba(255, 255, 255, 0.22), transparent 28%),
+    linear-gradient(135deg, #264d7f 0%, #bfd7fd 42%, #bfd7fd 100%);
   color: var(--copy);
   font-family: var(--font-body), sans-serif;
 }
@@ -67,14 +67,19 @@ select {
   opacity: 0.12;
 }
 
+.light-gradient-section {
+  background: linear-gradient(135deg, #bfd7fd 0%, #e8efff 100%);
+  color: var(--navy);
+}
+
 .glass-panel {
-  background: rgba(105, 121, 137, 0.48);
+  background: rgba(255, 255, 255, 0.2);
   backdrop-filter: blur(18px);
 }
 
 .technical-card {
   position: relative;
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.1);
 }
 
 .technical-card::after {
@@ -83,8 +88,8 @@ select {
   right: 0;
   width: 4rem;
   height: 4rem;
-  border-top: 2px solid rgba(38, 194, 137, 0.45);
-  border-right: 2px solid rgba(38, 194, 137, 0.45);
+  border-top: 2px solid rgba(111, 212, 57, 0.45);
+  border-right: 2px solid rgba(111, 212, 57, 0.45);
   content: "";
 }
 
@@ -94,7 +99,7 @@ select {
   overflow: hidden;
   border: 1px solid rgba(255, 255, 255, 0.12);
   background:
-    linear-gradient(135deg, rgba(2, 23, 56, 0.96), rgba(26, 44, 78, 0.82)),
+    linear-gradient(135deg, rgba(2, 23, 56, 0.96), rgba(191, 215, 253, 0.52)),
     linear-gradient(90deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0));
 }
 
@@ -111,8 +116,8 @@ select {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at top right, rgba(38, 194, 137, 0.32), transparent 26%),
-    linear-gradient(135deg, rgba(255, 255, 255, 0.02), rgba(38, 194, 137, 0.08));
+    radial-gradient(circle at top right, rgba(111, 212, 57, 0.32), transparent 26%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.02), rgba(111, 212, 57, 0.08));
 }
 
 .placeholder-chip {

@@ -100,6 +100,7 @@ export const company = {
     {
       name: "Mr. Ramachandrappa G",
       role: "GM (Rtd.), Rail Coach & Metro Complex, BEML",
+      image: "/images/Ramchandrappa.jpeg",
       note: "More than three decades of experience.",
       bio:
         "Experienced in green field projects, design and manufacture of jigs and fixtures, and the planning, establishment, and production of rolling stock programs.",
@@ -107,6 +108,7 @@ export const company = {
     {
       name: "Mr. NVS Sastry",
       role: "CGM (Rtd.), Rail Coach & Metro Complex, BEML",
+      image: "/images/shastry.jpeg",
       note: "More than three decades of experience.",
       bio:
         "Worked as consultant to Titagarh Rail Systems for four years and helped establish aluminium carbody assembly processes for Pune Metro. Also served as Associate VP Manufacturing at SAN Engineering & Locomotives, Bengaluru.",
@@ -114,6 +116,7 @@ export const company = {
     {
       name: "Mr. Sridhara SR",
       role: "GM (Rtd.), Rail Coach & Metro Complex & Corporate Establishment, BEML",
+      image: "/images/sridhar.jpeg",
       note: "More than three decades of experience.",
       bio:
         "Leads planning, project management, supply chain establishment, infrastructure setup, QMS, QAP, ITP, WPS, PQR, and welding inspection, testing, and certification initiatives.",
