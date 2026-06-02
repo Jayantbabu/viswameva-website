@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 import { MobileNav } from "@/app/_components/mobile-nav";
 import { company } from "@/app/_data/company";
@@ -22,9 +23,17 @@ export function SiteShell({ activePath, children }: SiteShellProps) {
         <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-6 px-5 py-4 md:px-8">
           <Link
             href="/"
-            className="max-w-[12rem] font-display text-lg font-black uppercase tracking-[0.28em] text-white md:max-w-none md:text-2xl"
+            aria-label={`${company.shortName} home`}
+            className="relative block h-14 w-48 shrink-0 overflow-hidden md:h-16 md:w-64"
           >
-            {company.shortName}
+            <Image
+              src="/images/logoHeader.png"
+              alt={company.shortName}
+              fill
+              sizes="(min-width: 768px) 16rem, 12rem"
+              className="object-cover object-[center_58%]"
+              priority
+            />
           </Link>
           <nav className="hidden items-center gap-8 md:flex">
             {navItems.map((item) => {
